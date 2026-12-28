@@ -21,3 +21,6 @@ Website quảng bá hình ảnh và cẩm nang du lịch ba miền Việt Nam, x
 2. Chép thư mục `vietnam-travel` vào `C:\xampp\htdocs\`.
 3. Mở trình duyệt truy cập `http://localhost/vietnam-travel/`.
 4. Bật MySQL trong XAMPP và import database.sql vào phpMyAdmin
+##Video demo vận hành
+https://drive.google.com/file/d/1a8nbxN0ihsz3z0U7v5a0MVUM0mP4qwNT/view?usp=drive_link
+
