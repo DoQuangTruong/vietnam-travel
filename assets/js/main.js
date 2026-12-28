@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function startAutoPlay() {
             stopAutoPlay();
-            timer = setInterval(() => goToSlide(current + 1), 5000);
+            timer = setInterval(() => goToSlide(current + 1), 2000);
         }
 
         function stopAutoPlay() {
